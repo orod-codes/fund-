@@ -1,0 +1,7 @@
+{
+  "name": "Ayrab Fund - Community Fundraising",
+  "description": "Start a fundraiser for yourself, a friend, or a charity. Trusted, secure, and community-driven fundraising powered by Ayrab Tech Solution.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
